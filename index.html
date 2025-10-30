@@ -1,0 +1,70 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Teacher's Day - Message Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage" aria-labelledby="cardTitle">
+    <!-- Card container -->
+    <section class="card" id="card" role="article" aria-label="Teacher's Day Card">
+      <!-- Front -->
+      <div class="card-face front" id="front">
+        <div class="glow"></div>
+        <div class="front-content">
+          <img class="profile" src="c:\Users\Rhea\OneDrive\Documents\Pictures\1761802621572.jpg" alt="Teacher profile picture (replace file)" />
+          <h1 id="cardTitle">Happy Teacher's Day</h1>
+          <h2 id="teacherName">Sir/ Ma'am [Sir Randy]</h2>
+          <p class="tease">Tap or click to open your message</p>
+          <button id="openBtn" class="btn" aria-controls="inside">Open</button>
+        </div>
+      </div>
+
+      <!-- Inside (the message) -->
+      <div class="card-face inside" id="inside" aria-hidden="true">
+        <canvas id="confettiCanvas" class="confetti"></canvas>
+
+        <div class="inside-content">
+          <header class="message-header">
+            <h3>Dear <span id="teacherNameInside">[Sir Randy]</span>,</h3>
+            <p class="subtitle">Your guidance lights our path ✨</p>
+          </header>
+
+          <div class="message-body" id="messageBody">
+            <p>
+              Thank you Sir sa tanan na learnings and pushing us to do our best.
+              hoping na damo pa na learning an magigain namon then ma i apply namon sa amon buhay.
+              the best ka sir!! thankyou again and Godbless always.
+            </p>
+          </div>
+
+          <footer class="message-footer">
+            <p class="from">With appreciation,</p>
+            <p class="student-name" id="studentName">[Kathy Ruado]</p>
+
+            <div class="controls">
+              <button id="playBtn" class="btn small">Play Music</button>
+              <button id="closeBtn" class="btn outline small">Close</button>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+    <!-- Decorative neon grid -->
+    <div class="grid-bg" aria-hidden="true"></div>
+  </main>
+
+  <!-- Optional background music -->
+  <!-- Replace the src with your MP3/OGG file or remove the audio element if not wanted -->
+  <audio id="bgMusic" loop preload="auto">
+    <!-- Example: place a file named bg-music.mp3 in the same folder or change src -->
+    <source src="bg-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
